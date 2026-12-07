@@ -1,4 +1,4 @@
-# Swarf feeds and speeds
+# feeds and speeds
 
 A CNC feeds and speeds calculator for milling, drilling and turning, in inch or metric. The whole app is one file, `index.html`, with no build step and no dependencies apart from two Google Fonts.
 
